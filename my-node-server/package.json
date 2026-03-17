@@ -1,0 +1,13 @@
+{
+  "name": "my-node-server",
+  "version": "1.0.0",
+  "description": "A simple Node.js server handling home and contact pages.",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
